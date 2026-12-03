@@ -2,7 +2,7 @@
 
 `consilience-judge-check` tests a rubric judge on the one kind of criterion whose right verdict needs no opinion: a stated number with a stated tolerance. It builds the test from the rubric itself, with no human labels and no second model.
 
-This page is what it found on two public benchmarks: **DRACO** (Perplexity) and **DiscoverPhysics**. Every number here is in the full write-up, with its limits: [studies/judge-check-2026](studies/judge-check-2026/README.md).
+This page is what it found on two public benchmarks: **DRACO** (Perplexity) and **DiscoverPhysics**. The protocol and the limits are in the preregistrations and the independent recount under [studies/judge-check-2026](studies/judge-check-2026/).
 
 ## DRACO: does the judge apply the tolerance the rubric states?
 
@@ -47,10 +47,8 @@ This page is what it found on two public benchmarks: **DRACO** (Perplexity) and 
 
 Both benchmarks publish their rubrics, prompts and code. That is the only reason this check was possible.
 
-## Run it yourself
+## Method and code
 
-```bash
-pip install "git+https://github.com/Anuja-Khatri/consilience-judge-check"
-```
-
-What the tool does and how to use it on another rubric or another judge: [README.md](README.md).
+The method and code behind these findings are withheld under The Consilience's
+protect-first policy and are available to reviewers and collaborators on request:
+anuja@theconsilience.io. See [METHOD_ACCESS.md](METHOD_ACCESS.md).
