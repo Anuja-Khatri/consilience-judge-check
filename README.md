@@ -19,8 +19,7 @@ Where a rubric's right answer is arithmetic, is the judge right?
   just outside the stated tolerance on 27 of 76 criteria. Full findings:
   [RESULTS.md](RESULTS.md).
 
-Part of [The Consilience](https://theconsilience.io), a verification layer for
-AI-for-science. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
+Part of [The Consilience](https://theconsilience.io), an independent research program on cross-field scientific discovery. All public repos: [github.com/Anuja-Khatri](https://github.com/Anuja-Khatri).
 
 > **Method and code.** The tool's code, the rubric reader, the test builder, the
 > judge prompts and the detailed study write-up are withheld under The
